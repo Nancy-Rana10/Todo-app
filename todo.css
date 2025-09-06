@@ -1,0 +1,29 @@
+body
+{
+    background-color: rgb(117, 111, 111);
+}
+h1
+{
+    color: white;
+    text-align: center;
+}
+textarea
+{
+    margin: 200px 0px 0px 200px;
+    height: 200px;
+    width: 400px;
+    font-size:40px;
+}
+#taskbox
+{
+    box-shadow: 5px 5px 40px ;
+    height: 300px;
+    width:500px;
+    position: absolute;
+    margin: -250px 0px 0px 850px;
+    font-size: 40px;
+    overflow-y: scroll;
+    border-radius: 20px;
+    color:antiquewhite;
+    cursor:pointer;
+}
